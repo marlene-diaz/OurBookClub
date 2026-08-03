@@ -1,10 +1,10 @@
-# Web Development Final Project - *Name of App Here*
+# Web Development Final Project - *Our Book Club*
 
-Submitted by: **Your Name Here**
+Submitted by: **Marlene Quizhpi Diaz**
 
-This web app: **insert description**
+This web app: **write book reviews, comment on them and find your next book to read1**
 
-Time spent: **X** hours spent in total
+Time spent: **6** hours spent in total
 
 ## Required Features
 
