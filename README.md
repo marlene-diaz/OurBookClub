@@ -69,13 +69,12 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-<img src='https://www.loom.com/share/219baa47e4da433ca1f4db2f9c739bbb' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='https://www.loom.com/share/313f629af45d439e8c10c9f25f7f07cb' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 
 GIF created with ... Loom
 
-https://www.loom.com/share/219baa47e4da433ca1f4db2f9c739bbb
-
+https://www.loom.com/share/313f629af45d439e8c10c9f25f7f07cb
 
 ## Notes
 
